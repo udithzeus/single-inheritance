@@ -1,0 +1,25 @@
+class Gender {
+    void showGender() {
+        System.out.println("Gender is Male.");
+    }
+}
+
+class Person extends Gender {
+    void printGender() {
+        System.out.println("Person gender shown.");
+    }
+
+    void showGender() {       
+        printGender();        
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+
+        Gender g;
+        g = new Person();     
+        g.showGender();       
+    }
+}
+
